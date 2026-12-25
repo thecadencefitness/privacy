@@ -1,0 +1,2 @@
+# privacy
+Cadence Fitness Privacy
